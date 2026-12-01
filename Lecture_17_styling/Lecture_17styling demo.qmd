@@ -1,0 +1,32 @@
+---
+title: "Lecture 17 demo"
+format: 
+  dashboard: 
+    theme: [cyborg, custom.scss]
+    fontcolor: lightblue
+    embed-resources: true
+---
+
+# Page 1
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+# Page 2
+```{r}
+#| fig-alt: "A line plot that shows population density on the x axis and percent college on the y axis, and generally there is a higher pecent college with more population density"
+
+library(ggplot2)
+midwest |>
+  ggplot() +
+  geom_point(aes(x = popdensity, y = percollege))
+```
+
+## Author info {height=15%}
+The author is Kyle Thayer
+<img src="KyleThayer.jpg"
+  height="50px"
+  alt="photo of Kyle Thayer,a white guy with a beard and glasses">
+
+
